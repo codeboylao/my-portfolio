@@ -1,4 +1,5 @@
-import { Briefcase, Code, User } from "lucide-react";
+import { Cable, Code, Users , TabletSmartphone} from "lucide-react";
+
 
 export const AboutSection = () => {
   return (
@@ -12,20 +13,21 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Passionate Web Developer & Tech Creator
+              Junior Frontend Developer | Turning Ideas into Code
             </h3>
 
             <p className="text-muted-foreground">
-              With over 5 years of experience in web development, I specialize
-              in creating responsive, accessible, and performant web
-              applications using modern technologies.
+              I’m a Frontend Developer passionate about building clean,
+              responsive, and user-friendly websites. Currently growing my
+              skills in JavaScript, React, Next.js, and TailwindCSS, and
+              bringing ideas to life through real-world projects. 
             </p>
 
             <p className="text-muted-foreground">
-              I'm passionate about creating elegant solutions to complex
-              problems, and I'm constantly learning new technologies and
-              techniques to stay at the forefront of the ever-evolving web
-              landscape.
+              I’m focused on improving my skills every day, learning by creating
+              real projects, and exploring new technologies to grow as a
+              developer. My goal is to craft user-friendly web experiences while
+              strengthening my foundation in frontend development.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -35,7 +37,7 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href=""
+                href="/cv.pdf" download="My_CV.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
@@ -43,7 +45,7 @@ export const AboutSection = () => {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-6">
+          <div className="grid grid-cols-1 gap-3">
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
@@ -61,13 +63,12 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <User className="h-6 w-6 text-primary" />
+                  <TabletSmartphone className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">UI/UX Design</h4>
+                  <h4 className="font-semibold text-lg">Responsive Design</h4>
                   <p className="text-muted-foreground">
-                    Designing intuitive user interfaces and seamless user
-                    experiences.
+                    Creating layouts that work seamlessly across mobile, tablet, and desktop devices.
                   </p>
                 </div>
               </div>
@@ -75,14 +76,26 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <Briefcase className="h-6 w-6 text-primary" />
+                  <Users className="h-6 w-6 text-primary" />
                 </div>
 
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Project Management</h4>
+                  <h4 className="font-semibold text-lg">Version Control</h4>
                   <p className="text-muted-foreground">
-                    Leading projects from conception to completion with agile
-                    methodologies.
+                    Managing code and collaborating on projects with Git and GitHub.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="gradient-border p-6 card-hover">
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-full bg-primary/10">
+                  <Cable className="h-6 w-6 text-primary" />
+                </div>
+                <div className="text-left">
+                  <h4 className="font-semibold text-lg">API Integration</h4>
+                  <p className="text-muted-foreground">
+                   Connecting applications to REST APIs and displaying dynamic data in user-friendly ways.
                   </p>
                 </div>
               </div>

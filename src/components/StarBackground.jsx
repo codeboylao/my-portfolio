@@ -21,7 +21,7 @@ export const StarBackground = () => {
   }, []);
 
   const generateStars = () => {
-    const numberOfStars = Math.floor(
+    const numberOfStars = Math.floor( 
       (window.innerWidth * window.innerHeight) / 10000
     );
 

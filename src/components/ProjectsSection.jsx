@@ -3,33 +3,35 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
-    image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
-    githubUrl: "#",
+    title: "Budget Pal — Expense & Budget Tracker",
+    description:
+     "Budget Pal is a lightweight, responsive web application built with vanilla JavaScript, HTML, and CSS",
+    image: "/projects/lightmode.png",
+    tags: ["HTML", "JAVASCRIPT", "CSS"],
+    demoUrl: "https://budgettrackerbycodeboy.netlify.app/",
+    githubUrl: "https://github.com/codeboylao/budgettracker",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Todo Task Manager",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
-    image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
-    demoUrl: "#",
-    githubUrl: "#",
+      "A basic to-do app built with Vanila JAVASCRIPT,HTML,CSS marked them as completed,using Local storage",
+    image: "/projects/TodoTask.png",
+    tags: ["HTML", "JAVASCRIPT", "CSS"],
+    demoUrl: "https://todotaskcodeboylao.netlify.app/",
+    githubUrl: "https://github.com/codeboylao/TodoTask",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
+    title: "Typing test App",
     description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
-    image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
+      "Typing test App, built with HTML, CSS, JAVASCRIPT, Api call ",
+    image: "/projects/typingTest.png",
+    tags: ["HTML", "JAVASCRIPT", "CSS"],
     demoUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/codeboylao/typingTestApp",
   },
+  
 ];
 
 export const ProjectsSection = () => {
@@ -100,7 +102,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/codeboylao"
           >
             Check My Github <ArrowRight size={16} />
           </a>
